@@ -1,0 +1,41 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap'); */
+
+*{
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.btn-mod{
+    display: block;
+    margin: 100px auto;
+    box-shadow: 10px 10px 8px rgba(0, 0, 0, 0.379);
+}
+.modal-form{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+.modal-form input{
+    padding: 10px 20px;
+    border: none;
+    border-bottom: 1px solid rgb(138, 135, 135);
+}
+.modal-form input::placeholder{
+    text-align: center;
+    text-transform: uppercase;
+}
+.modal-form .btn-sub{
+    background: green;
+    text-transform: uppercase;
+    color: #ffff;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Kings&display=swap');
+
+.modal-footer{
+font-family: "Kings", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
